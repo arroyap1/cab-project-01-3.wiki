@@ -1,5 +1,5 @@
 # **Welcome to our Fleet Vehicle Project!**
-Here you can find details about our project including: background, additional files and resources, and how to install our database.
+Here you can find documentation of the design and development for our project including: background, additional files and resources, and how to install our database.
 
 ## **Stage IIa:** 
 ### In this stage we created a rough draft of what our database would solve and look like.
