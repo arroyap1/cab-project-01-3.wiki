@@ -7,7 +7,7 @@ In this stage we created a rough draft of what our database would solve and look
 > * [Proposal Presentation](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/da426f79c350a8992e5611a6f3d6e53663aa5a55/doc/2a/Group%203%20Write%20Up%20Proposal.pdf)
 
 ## **Stage IIb:** 
-### In this stage we created our final draft for our proposal and database design idea.
+In this stage we created our final draft for our proposal and database design idea.
 > * (Link to proposal)
 > * (Link to Specifications)
 
