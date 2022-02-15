@@ -1,16 +1,35 @@
 # **Welcome to our Fleet Vehicle Project!**
 Here you can find documentation of the design and development of our project including: background, additional files and resources, and how to install our database.
 
-## **Stage IIa:** 
-In this stage we created a rough draft of what our database would solve and look like.
+## **Purpose:**
+The purpose of our project is to create a database that provides the user with...
+
+## **Stage IIa: Project Proposal Pitch** 
+In this stage, we created a rough draft of what our database would solve and look like.
 > * [Proposal Presentation](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/da426f79c350a8992e5611a6f3d6e53663aa5a55/doc/2a/Group%203%20Proposal%20Slides.pdf)
 > * [Rough Draft Proposal](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/da426f79c350a8992e5611a6f3d6e53663aa5a55/doc/2a/Group%203%20Write%20Up%20Proposal.pdf)
 
-## **Stage IIb:** 
-In this stage we created our final draft for our proposal and database design idea.
+## **Stage IIb: Project Proposal and Specifications** 
+In this stage, we created our final draft for our proposal and database design idea.
 > * (Link to proposal)
 > * (Link to Specifications)
 
+## **Stage III – Elaboration: Database Model** 
+To come...
+
+## **Stage IV – Elaboration: Database Design**
+To come...
+
+## **Stage Va – Construction: Tables in PostgreSQL, Queries in SQL**
+To come...
+
+## **Stage Vb – Construction: User Interface and Testing**
+
+## **Stage VI – Transition: Testing and Final Project Presentation**
+
+## **Stage VII – Transition: Final Project Report**
+
+## **How To Download:**
 
 
 
