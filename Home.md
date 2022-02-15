@@ -32,7 +32,7 @@ To come...
 ## **Stage VII – Transition: Final Project Report**
 To come...
 
-## **How To Download:**
+## **How To Install:**
 (Insert directions on how to download database)
 
 
