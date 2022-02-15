@@ -24,12 +24,16 @@ To come...
 To come...
 
 ## **Stage Vb – Construction: User Interface and Testing**
+To come...
 
 ## **Stage VI – Transition: Testing and Final Project Presentation**
+To come...
 
 ## **Stage VII – Transition: Final Project Report**
+To come...
 
 ## **How To Download:**
+(Insert directions on how to download database)
 
 
 
