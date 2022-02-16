@@ -2,8 +2,7 @@
 Here you can find documentation of the design and development of our project including: background, additional files and resources, and how to install our database.
 
 ## **Purpose:**
-The purpose of our project is to create a database that provides the user with...
-
+The purpose of our project is to create a database that provides an interactive user interface that allows both a user to input and retrieve information regarding TCNJ's vehicle fleet. This database is made to help TCNJ find the most cost efficient and environmentally friendly alternatives to their vehicle fleets. The database will allow the user to retrieve specific attributes of the data as well as compare data using boolean expressions. The database highlights different characteristics per vehicle and can also be updated by the administrator.
 ## **Stage IIa: Project Proposal Pitch** 
 In this stage, we created a rough draft of what our database would solve and look like.
 > * [Proposal Presentation](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/da426f79c350a8992e5611a6f3d6e53663aa5a55/doc/2a/Group%203%20Proposal%20Slides.pdf)
