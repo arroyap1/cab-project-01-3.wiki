@@ -19,7 +19,7 @@ In this stage we created a ER diagram and a relational schema for our database.
 
 ## **Mid-Semester Overview:**
 Here is an mid-semester overview of what we have accomplished.
-> * [Mid-Semester Report]()
+> * [Mid-Semester Report](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/218e0234668681d6d5da6e5e08552145ce987342/doc/Mid-Semester/Mid-Semester%20Report.pdf)
 > * [Mid-Semester Presentation](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/3af75a43ec75709e96665adee872c17bd0e3ce31/doc/Mid-Semester/Mid%20Semester%20Presentation.pptx)
 
 ## **Stage IV – Elaboration: Database Design**
