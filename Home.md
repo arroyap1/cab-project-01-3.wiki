@@ -24,7 +24,8 @@ Here is an mid-semester overview of what we have accomplished.
 > * [Mid-Semester Presentation](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/c21e92f5d2d69c3ce94cb646415ad6fd71ab4808/doc/Mid-Semester/Mid%20Semester%20Presentation.pdf)
 
 ## **Stage IV – Elaboration: Database Design**
-To come...
+In this stage we performed normalization on our relational schema to make sure it was in BCNF, demonstrated sample virtual tables, and gave a set of SQL queries.
+> * [Database Design](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/4ab5a1887e79744470f895b377f14d46d9160474/doc/4/Stage%20IV%20-%20Elaboration_%20Database%20Design.pdf)
 
 ## **Stage Va – Construction: Tables in PostgreSQL, Queries in SQL**
 To come...
