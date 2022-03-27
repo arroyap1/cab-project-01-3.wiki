@@ -10,7 +10,7 @@ In this stage, we created a rough draft of what our database would solve and loo
 
 ## **Stage IIb: Project Proposal and Specifications** 
 In this stage, we created our final draft for our proposal and database design idea.
-> * [Project Proposal and Specifications [Final Draft]](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/6668ed08706dfed350d0e27578e349f9f263147e/doc/2b/Project%20Proposal%20and%20Specifications.docx)
+> * [Project Proposal and Specifications [Final Draft]](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/ff0984643c3a7817f9979c834e11cf2aea3be651/doc/2b/Project%20Proposal%20and%20Specifications.pdf)
 > * [Input View [Revised]](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/ff0984643c3a7817f9979c834e11cf2aea3be651/doc/2b/Input%20Screen%20(Revised).pdf)
 
 ## **Stage III – Elaboration: Database Model** 
