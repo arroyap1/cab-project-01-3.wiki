@@ -11,11 +11,12 @@ In this stage, we created a rough draft of what our database would solve and loo
 ## **Stage IIb: Project Proposal and Specifications** 
 In this stage, we created our final draft for our proposal and database design idea.
 > * [Project Proposal and Specifications [Final Draft]](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/6668ed08706dfed350d0e27578e349f9f263147e/doc/2b/Project%20Proposal%20and%20Specifications.docx)
+> * [Input View [Revised]](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/d225a614794f2ff2dba0dc3e75c3908927bc2897/doc/2b/Input%20Screen%20(Revised).pdf)
 
 ## **Stage III – Elaboration: Database Model** 
 In this stage we created a ER diagram and a relational schema for our database.
-> * [ER Diagram](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/7aa2809542a5c1e154e25a467c9ca6da34ef33b1/doc/3/ER%20Diagram.pdf)
-> * [Relational Schema](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/7aa2809542a5c1e154e25a467c9ca6da34ef33b1/doc/3/Relational%20Schema.pdf)
+> * [ER Diagram](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/d225a614794f2ff2dba0dc3e75c3908927bc2897/doc/3/ER%20Diagram%20(Revised).pdf)
+> * [Relational Schema](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/43f78a756dfaccdc332c6d89060d24842d7a04b4/doc/3/Relational%20Schema%20(Revised).pdf)
 
 ## **Mid-Semester Overview:**
 Here is an mid-semester overview of what we have accomplished.
