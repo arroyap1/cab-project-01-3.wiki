@@ -16,7 +16,7 @@ In this stage, we created our final draft for our proposal and database design i
 ## **Stage III – Elaboration: Database Model** 
 In this stage we created a ER diagram and a relational schema for our database.
 > * [ER Diagram](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/d225a614794f2ff2dba0dc3e75c3908927bc2897/doc/3/ER%20Diagram%20(Revised).pdf)
-> * [Relational Schema](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/43f78a756dfaccdc332c6d89060d24842d7a04b4/doc/3/Relational%20Schema%20(Revised).pdf)
+> * [Relational Schema](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/0e44b37a33f2e366cb1481608d8103c26ff9c2a3/doc/3/Relational%20Schema%20(Revised).pdf)
 
 ## **Mid-Semester Overview:**
 Here is an mid-semester overview of what we have accomplished.
