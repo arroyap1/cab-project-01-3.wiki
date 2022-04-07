@@ -28,7 +28,10 @@ In this stage we performed normalization on our relational schema to make sure i
 > * [Database Design](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/4ab5a1887e79744470f895b377f14d46d9160474/doc/4/Stage%20IV%20-%20Elaboration_%20Database%20Design.pdf)
 
 ## **Stage Va – Construction: Tables in PostgreSQL, Queries in SQL**
-To come...
+In this stage, we created CSV files with our data and created a SQL file that creates our database, tables, and views. We also created a python script to automate our INSERT SQL commands and inserted them into the SQL file. Lastly, we created a bash file that executes our python script, creates our database, and populates our tables.
+> * [Bash File](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/9a8de807df72236517f8b3bbb0ea3297a6df3bdf/doc/5a/build_db.sh)
+> * [Python File](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/9a8de807df72236517f8b3bbb0ea3297a6df3bdf/doc/5a/build_db.py)
+> * [SQL File](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/9a8de807df72236517f8b3bbb0ea3297a6df3bdf/doc/5a/database.sql)
 
 ## **Stage Vb – Construction: User Interface and Testing**
 To come...
