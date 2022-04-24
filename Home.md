@@ -34,7 +34,10 @@ In this stage, we created CSV files with our data and created a SQL file that cr
 > * [SQL File](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/9a8de807df72236517f8b3bbb0ea3297a6df3bdf/doc/5a/database.sql)
 
 ## **Stage Vb – Construction: User Interface and Testing**
-To come...
+In this stage, we created a user interface for the user using flask and python. We thus integrated our tables of information into a website a user can use to make specific queries about our fleet vehicle database.
+> * [Python Script](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/b3a2598bdcdf3ab2fbefde61d13c225940697c02/doc/5b/app.py)
+> * [Form HTML](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/b3a2598bdcdf3ab2fbefde61d13c225940697c02/doc/5b/my-form.html)
+> * [Result HTML](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/b3a2598bdcdf3ab2fbefde61d13c225940697c02/doc/5b/my-result.html)
 
 ## **Stage VI – Transition: Testing and Final Project Presentation**
 To come...
