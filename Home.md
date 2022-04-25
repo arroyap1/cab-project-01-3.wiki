@@ -25,7 +25,7 @@ Here is an mid-semester overview of what we have accomplished.
 
 ## **Stage IV – Elaboration: Database Design**
 In this stage we performed normalization on our relational schema to make sure it was in BCNF, demonstrated sample virtual tables, and gave a set of SQL queries.
-> * [Database Design](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/4ab5a1887e79744470f895b377f14d46d9160474/doc/4/Stage%20IV%20-%20Elaboration_%20Database%20Design.pdf)
+> * [Database Design](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/988579f82b03e8eb14847feb77b823333e467fcf/doc/4/Revised_%20Stage%20IV%20-%20Elaboration_%20Database%20Design%20(1).pdf)
 
 ## **Stage Va – Construction: Tables in PostgreSQL, Queries in SQL**
 In this stage, we created CSV files with our data and created a SQL file that creates our database, tables, and views. We also created a python script to automate our INSERT SQL commands and inserted them into the SQL file. Lastly, we created a bash file that executes our python script, creates our database, and populates our tables.
@@ -36,8 +36,8 @@ In this stage, we created CSV files with our data and created a SQL file that cr
 ## **Stage Vb – Construction: User Interface and Testing**
 In this stage, we created a user interface for the user using flask and python. We thus integrated our tables of information into a website a user can use to make specific queries about our fleet vehicle database.
 > * [Python Script](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/b3a2598bdcdf3ab2fbefde61d13c225940697c02/doc/5b/app.py)
-> * [Form HTML](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/b3a2598bdcdf3ab2fbefde61d13c225940697c02/doc/5b/my-form.html)
-> * [Result HTML](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/b3a2598bdcdf3ab2fbefde61d13c225940697c02/doc/5b/my-result.html)
+> * [Form HTML](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/988579f82b03e8eb14847feb77b823333e467fcf/doc/5b/templates/my-form.html)
+> * [Result HTML](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/988579f82b03e8eb14847feb77b823333e467fcf/doc/5b/templates/my-result.html)
 
 ## **Stage VI – Transition: Testing and Final Project Presentation**
 To come...
