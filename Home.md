@@ -46,12 +46,12 @@ To come...
 To come...
 
 ## **How To Install:**
-One time installation:
-# install python pip and psycopg2 packages
+### One time installation:
+install python pip and psycopg2 packages
     sudo pacman -Syu
     sudo pacman -S python-pip python-psycopg2
 
-# install flask
+install flask
     pip install flask
 
 
