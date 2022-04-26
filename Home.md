@@ -46,7 +46,14 @@ To come...
 To come...
 
 ## **How To Install:**
-(Insert directions on how to download database)
+One time installation:
+# install python pip and psycopg2 packages
+    sudo pacman -Syu
+    sudo pacman -S python-pip python-psycopg2
+
+# install flask
+    pip install flask
+
 
 
 
