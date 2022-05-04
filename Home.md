@@ -40,7 +40,8 @@ In this stage, we created a user interface for the user using flask and python. 
 > * [Result HTML](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/988579f82b03e8eb14847feb77b823333e467fcf/doc/5b/templates/my-result.html)
 
 ## **Stage VI – Transition: Testing and Final Project Presentation**
-To come...
+In this stage, we created a presentation to present a summary of our project and demonstrate the working of our module.
+> * [Final Presentation](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/508eb5fb4e235641be2eb801fbfb22d2f7738eb5/doc/6/Final%20Presentation.pdf)
 
 ## **Stage VII – Transition: Final Project Report**
 To come...
