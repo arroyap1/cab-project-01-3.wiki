@@ -46,6 +46,8 @@ To come...
 To come...
 
 ## **How To Install:**
+###Clone our GitHub
+    git clone https://github.com/TCNJ-degoodj/cab-project-01-3
 ### One time installation:
     #install python pip and psycopg2 packages
     sudo pacman -Syu
