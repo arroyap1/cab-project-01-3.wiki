@@ -55,6 +55,7 @@ To come...
     pip install flask
 ### Clone our GitHub
     git clone https://github.com/TCNJ-degoodj/cab-project-01-3
+    # log into you GitHub account
     cd doc/5a/
     chmod 755 build_db.sh
     ./build_db.sh
