@@ -46,11 +46,6 @@ To come...
 To come...
 
 ## **How To Install:**
-### Clone our GitHub
-    git clone https://github.com/TCNJ-degoodj/cab-project-01-3
-    cd doc/5a/
-    chmod 755 build_db.sh
-    ./build_db.sh
 ### One time installation:
     #install python pip and psycopg2 packages
     sudo pacman -Syu
@@ -58,6 +53,12 @@ To come...
 
     #install flask
     pip install flask
+### Clone our GitHub
+    git clone https://github.com/TCNJ-degoodj/cab-project-01-3
+    cd doc/5a/
+    chmod 755 build_db.sh
+    ./build_db.sh
+    cd ../5b/
 ### Usage
     export FLASK_APP=app.py
     flask run
