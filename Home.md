@@ -44,7 +44,10 @@ In this stage, we created a presentation to present a summary of our project and
 > * [Final Presentation](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/508eb5fb4e235641be2eb801fbfb22d2f7738eb5/doc/6/Final%20Presentation.pdf)
 
 ## **Stage VII – Transition: Final Project Report**
-To come...
+In this stage, we compiled a Final Project Report where we cover all the materials throughout the semester we constructed that led us to our final product. 
+> * [Project Report]()
+> * [Project Report]()
+
 
 ## **How To Install:**
 ### One time installation:
