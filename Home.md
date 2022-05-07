@@ -45,7 +45,7 @@ In this stage, we created a presentation to present a summary of our project and
 
 ## **Stage VII – Transition: Final Project Report**
 In this stage, we compiled a Final Project Report where we cover all the materials throughout the semester we constructed that led us to our final product. 
-> * [Project Report]()
+> * [Project Report](https://github.com/arroyap1/cab-project-01-3/blob/1cb0ab5b7eed40f7f9a5b637274b266a9104ac33/doc/7/Final%20Report%20.pdf)
 > * [Construction: Tables, Queries, and User Interface](https://github.com/TCNJ-degoodj/cab-project-01-3/blob/33c32cd783a9843393fb6c0e98605b098a5546da/doc/7/Construction:%20Tables,%20Queries,%20and%20User%20Interface/database.sql)
 
 
